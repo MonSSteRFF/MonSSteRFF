@@ -7,67 +7,38 @@
 
 ### Привет, я Влад 👋
 
-Fullstack-разработчик. Создаю веб-приложения, десктопные утилиты и инструменты для игр. Здесь — мои проекты и вклад в open source, в том числе в экосистему LocalExile.
+Fullstack-разработчик. Создаю веб-приложения, десктопные утилиты и инструменты для игр. Участвую в open source и развитии экосистемы LocalExile.
 
-### Проекты
+### Web
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🏭 Factorio Mod Manager
-
-Наборы модов прямо в интерфейсе Factorio. Создание, редактирование и переключение модпаков.
-
-**C++ · Windows · Game tooling**
-
-<a href="https://github.com/MonSSteRFF/factorio_mod_manager">Репозиторий ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-#### ⚒️ PoE Crafter
-
-Автоматизация Alteration-крафта для LocalExile. Фильтры модификаторов, пакетная обработка и статистика.
-
-**Rust · Windows · LocalExile**
-
-<a href="https://github.com/MonSSteRFF/path-of-exile-crafter">Репозиторий ↗</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🚀 Mars
-
-Веб-приложение для просмотра фотографий марсохода Curiosity.
-
-**TypeScript · Web**
-
-<a href="https://github.com/MonSSteRFF/mars">Репозиторий ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-#### 🧭 Waypoint · Open source
-
-Участвую в развитии лаунчера LocalExile — инструмента для установки, запуска и управления локальным окружением.
-
-**C# · .NET · Desktop**
-
-<a href="https://github.com/LocalExile/Waypoint">Проект ↗</a> &nbsp; · &nbsp; <a href="https://github.com/LocalExile/Waypoint/pulls?q=is%3Apr+author%3AMonSSteRFF">Мои pull requests ↗</a>
-
-</td>
-</tr>
-</table>
-
-### Технологии
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-182235?style=for-the-badge&amp;logo=typescript&amp;logoColor=61DAFB" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-182235?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Rust-182235?style=for-the-badge&amp;logo=rust&amp;logoColor=F3B89D" alt="Rust" />
-  <img src="https://img.shields.io/badge/C%2B%2B-182235?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=80BFFF" alt="C++" />
-  <img src="https://img.shields.io/badge/C%23%20%2F%20.NET-182235?style=for-the-badge&amp;logo=dotnet&amp;logoColor=C4B5FD" alt="C# and .NET" />
+<p align="center">
+  <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" width="48" height="48" alt="TypeScript" title="TypeScript" /></a>&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="48" height="48" alt="JavaScript" title="JavaScript" /></a>&nbsp;
+  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="48" height="48" alt="React" title="React" /></a>&nbsp;
+  <a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" width="48" height="48" alt="Next.js" title="Next.js" /></a>&nbsp;
+  <a href="https://nestjs.com/"><img src="https://skillicons.dev/icons?i=nestjs&amp;theme=dark" width="48" height="48" alt="NestJS" title="NestJS" /></a>
 </p>
+
+### Desktop
+
+<p align="center">
+  <a href="https://www.rust-lang.org/"><img src="https://skillicons.dev/icons?i=rust&amp;theme=dark" width="48" height="48" alt="Rust" title="Rust" /></a>&nbsp;
+  <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp&amp;theme=dark" width="48" height="48" alt="C++" title="C++" /></a>&nbsp;
+  <a href="https://dotnet.microsoft.com/languages/csharp"><img src="https://skillicons.dev/icons?i=cs&amp;theme=dark" width="48" height="48" alt="C#" title="C#" /></a>&nbsp;
+  <a href="https://dotnet.microsoft.com/"><img src="https://skillicons.dev/icons?i=dotnet&amp;theme=dark" width="48" height="48" alt=".NET" title=".NET" /></a>
+</p>
+
+### AI &amp; Tools
+
+<p align="center">
+  <a href="https://openai.com/codex/"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/codex-color.svg" width="48" height="48" alt="OpenAI Codex" title="OpenAI Codex" /></a>&nbsp;
+  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="48" height="48" alt="Git" title="Git" /></a>&nbsp;
+  <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="48" height="48" alt="GitHub" title="GitHub" /></a>
+</p>
+<p align="center"><b>Codex · AI-assisted development · Git · GitHub</b></p>
+
+### Активность
+
+<a href="https://github.com/MonSSteRFF?tab=overview">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MonSSteRFF&amp;bg_color=101827&amp;color=94a3b8&amp;title_color=c4b5fd&amp;line=67e8c1&amp;point=a78bfa&amp;area_color=67e8c1&amp;area=true&amp;hide_border=true&amp;radius=16&amp;custom_title=Contribution%20activity&amp;days=31" width="100%" alt="График GitHub-активности MonSSteRFF за последние 31 день" />
+</a>
