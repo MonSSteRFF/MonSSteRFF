@@ -9,7 +9,7 @@
 
 Fullstack developer building web applications, desktop utilities, and game tools. I contribute to open source and the LocalExile ecosystem.
 
-### Web
+### Languages & Tools
 
 <p align="center">
   <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" width="48" height="48" alt="TypeScript" title="TypeScript" /></a>&nbsp;
@@ -17,24 +17,12 @@ Fullstack developer building web applications, desktop utilities, and game tools
   <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="48" height="48" alt="React" title="React" /></a>&nbsp;
   <a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" width="48" height="48" alt="Next.js" title="Next.js" /></a>&nbsp;
   <a href="https://nestjs.com/"><img src="https://skillicons.dev/icons?i=nestjs&amp;theme=dark" width="48" height="48" alt="NestJS" title="NestJS" /></a>
-</p>
 
-### Desktop
-
-<p align="center">
   <a href="https://www.rust-lang.org/"><img src="https://skillicons.dev/icons?i=rust&amp;theme=dark" width="48" height="48" alt="Rust" title="Rust" /></a>&nbsp;
   <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp&amp;theme=dark" width="48" height="48" alt="C++" title="C++" /></a>&nbsp;
   <a href="https://dotnet.microsoft.com/languages/csharp"><img src="https://skillicons.dev/icons?i=cs&amp;theme=dark" width="48" height="48" alt="C#" title="C#" /></a>&nbsp;
   <a href="https://dotnet.microsoft.com/"><img src="https://skillicons.dev/icons?i=dotnet&amp;theme=dark" width="48" height="48" alt=".NET" title=".NET" /></a>
-</p>
 
-### Tools
-
-<p align="center">
   <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="48" height="48" alt="Git" title="Git" /></a>&nbsp;
   <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="48" height="48" alt="GitHub" title="GitHub" /></a>
 </p>
-
-### Activity
-
-[Commits, pull requests, and open-source contributions →](https://github.com/MonSSteRFF?tab=overview#year-link-2026)
