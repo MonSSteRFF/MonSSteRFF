@@ -1,10 +1,5 @@
 <img src="./assets/header.svg" width="100%" alt="MonSSteRFF — Fullstack developer. Web, desktop and game tools." />
 
-<p align="center">
-  <a href="https://github.com/MonSSteRFF?tab=repositories">Repositories</a> &nbsp; / &nbsp;
-  <a href="https://github.com/MonSSteRFF?tab=overview">Activity</a>
-</p>
-
 ### Hi, I'm Vlad 👋
 
 Fullstack developer building web applications, desktop utilities, and game tools. I contribute to open source and the LocalExile ecosystem.
