@@ -5,9 +5,9 @@
   <a href="https://github.com/MonSSteRFF?tab=overview">Activity</a>
 </p>
 
-### Привет, я Влад 👋
+### Hi, I'm Vlad 👋
 
-Fullstack-разработчик. Создаю веб-приложения, десктопные утилиты и инструменты для игр. Участвую в open source и развитии экосистемы LocalExile.
+Fullstack developer building web applications, desktop utilities, and game tools. I contribute to open source and the LocalExile ecosystem.
 
 ### Web
 
@@ -35,6 +35,6 @@ Fullstack-разработчик. Создаю веб-приложения, де
   <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="48" height="48" alt="GitHub" title="GitHub" /></a>
 </p>
 
-### Активность
+### Activity
 
-[Коммиты, pull requests и вклад в open source →](https://github.com/MonSSteRFF?tab=overview#year-link-2026)
+[Commits, pull requests, and open-source contributions →](https://github.com/MonSSteRFF?tab=overview#year-link-2026)
